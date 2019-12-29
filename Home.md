@@ -11,4 +11,5 @@
 * Economy
 * Scoreboard
 * Custom Generator
+* Permissions
 * API
