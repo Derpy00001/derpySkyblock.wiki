@@ -3,7 +3,7 @@
 
 ***
 
-* Creating Challenges
+* [Creating, Editing, Removing Challenges](https://github.com/Derpy00001/derpySkyblock/wiki/Challenges)
 * Editing the Shop
 * Creating Island Templates
 * Island Upgrades
